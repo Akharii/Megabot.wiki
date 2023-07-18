@@ -19,7 +19,7 @@ FunctionCall:
 ;
 
 FunctionName:
-    "sort" | "sum" | "max" | "min"| "mod"
+    "sort" | "sum" | "max" | "min" | "mod"
 ;
 
 Dice:
