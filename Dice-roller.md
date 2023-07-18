@@ -1,8 +1,8 @@
-Le dice roller est une partie du Megabot qui peut lancer des dés en utilisant la grammaire définie avec TextX. Il permet de créer des expressions complexes de lancement de dés avec des opérations mathématiques et des fonctions personnalisées. Les dés peuvent être exprimés en notation standard (par exemple, 1d6) ou en utilisant des fonctions pour des opérations plus avancées.
+Le Dice Roller est une fonctionnalité du Megabot qui peut lancer des dés en utilisant la grammaire définie avec TextX. Il permet de créer des expressions complexes de lancement de dés avec des opérations mathématiques et des fonctions personnalisées. Les dés peuvent être exprimés en notation standard (par exemple, 1d6) ou en utilisant des fonctions pour des opérations plus avancées.
 
 # Spécifications du Bot
 
-Le bot Discord est écrit en Python et utilise TextX pour l'analyse syntaxique des expressions de dés. La grammaire pour les expressions de dés est définie comme suit :
+Le Dice Roller est écrit en Python et utilise TextX pour l'analyse syntaxique des expressions de dés. La grammaire pour les expressions de dés est définie comme suit :
 
 ```
 """
