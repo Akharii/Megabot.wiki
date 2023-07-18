@@ -1,6 +1,6 @@
 # Dice roller avec TextX
 
-Le dice roller est un outil pratique contenu dans le Megabot pour lancer des dés en utilisant la grammaire définie avec TextX. Il permet de créer des expressions complexes de lancement de dés avec des opérations mathématiques et des fonctions personnalisées. Les dés peuvent être exprimés en notation standard (par exemple, 1d6) ou en utilisant des fonctions pour des opérations plus avancées.
+Le dice roller est une partie du Megabot qui peut lancer des dés en utilisant la grammaire définie avec TextX. Il permet de créer des expressions complexes de lancement de dés avec des opérations mathématiques et des fonctions personnalisées. Les dés peuvent être exprimés en notation standard (par exemple, 1d6) ou en utilisant des fonctions pour des opérations plus avancées.
 
 ## Spécifications du Bot
 
